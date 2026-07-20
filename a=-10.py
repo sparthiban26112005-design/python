@@ -1,0 +1,10 @@
+a=-10
+c=+10.0
+d=true
+f=false
+true=1
+e="Ragav"
+print(a,c)
+print(type(a),type(c),type(d),type(e))
+print(type(d),type(f))
+print(true)
